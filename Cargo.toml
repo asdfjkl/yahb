@@ -1,0 +1,25 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/yahb-core",
+    "crates/yahb-cli",
+    "crates/yahb-gui",
+]
+
+[workspace.package]
+version = "1.2.0"
+edition = "2021"
+license = "GPL-3.0-only"
+
+[workspace.dependencies]
+windows = "0.61"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+winresource = "0.1"
+
+[profile.release]
+opt-level = "z"
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true
