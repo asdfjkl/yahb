@@ -50,7 +50,7 @@ Moreover:
 
 ## Requirements
 
-* 64-bit Windows 10 or Windows 11. No .NET Framework or Visual C++ Redistributable required.
+* 64-bit Windows 10 or Windows 11.
 * **Locally attached drives** MUST be NTFS-formatted so hardlinks can be created.
 * **Network shares** must expose hardlink creation to Windows APIs (e.g. Samba with [Unix Extensions](https://www.samba.org/samba/docs/current/man-html/smb.conf.5.html#UNIXEXTENSIONS), supported out-of-the-box by most Synology/QNAP NAS devices).
 * **Administrator rights** are required only when using Volume Shadow Copy (`/vss` in CLI, or "Copy Currently Opened Files" in `yahbackup.exe`, which prompts via UAC to restart elevated).
