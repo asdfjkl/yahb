@@ -190,6 +190,12 @@ cargo build --release --workspace
 
 Compiled standalone executables are written to `target\release\yahb.exe` and `target\release\yahbackup.exe`.
 
+To build the Windows setup installer (`target\inno\yahb_setup.exe`) with Inno Setup 6:
+
+```powershell
+iscc inno\inno_setup_file.iss
+```
+
 Run automated tests (unit + black-box CLI integration tests):
 
 ```powershell
