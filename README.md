@@ -7,6 +7,8 @@ This repository contains both tools sharing a single Rust core library:
 * `yahb.exe` — command-line tool
 * `yahbackup.exe` — native Win32 GUI (High-DPI aware)
 
+![YAHBackup GUI screenshot](https://raw.githubusercontent.com/asdfjkl/yahb/master/screenshot.png)
+
 ## Download & Installation
 
 The latest release is available [HERE](https://github.com/asdfjkl/yahb/releases).
