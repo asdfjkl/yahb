@@ -206,4 +206,4 @@ cargo test -p yahb-core vss_copies_locked_file -- --ignored --nocapture
 
 Released under the **GNU General Public License v3** (see `LICENSE`).
 
-GUI application icon (`AppIcon.ico`) from [KDE Oxygen Icons](https://develop.kde.org/frameworks/oxygen-icons), licensed under GNU LGPL v3.
+GUI application icon (`AppIcon.ico`) from [KDE Oxygen Icons](https://develop.kde.org/frameworks/oxygen-icons), copyright KDE, licensed under GNU LGPL version 3 or later.
